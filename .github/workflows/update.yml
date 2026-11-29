@@ -1,0 +1,36 @@
+name: Update FanCode Playlist
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'   # প্রতি ২ ঘণ্টায় (UTC)
+  workflow_dispatch:         # Manual run এর জন্য
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate playlist
+        run: python scripts/generate.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fancode_live.m3u fancode_live.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update playlist $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
