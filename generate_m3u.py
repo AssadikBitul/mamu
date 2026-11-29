@@ -1,72 +1,76 @@
-from curl_cffi import requests
+import json
+import datetime
+import urllib.request
+from zoneinfo import ZoneInfo
 
-API_URL = "https://englishpr.assadikb.workers.dev/"
-OUTPUT_FILE = "playlist.m3u"
+JSON_URL = "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json"
+OLD_DOMAIN = "https://in-mc-vod.fancode.com"
+NEW_DOMAIN = "https://bd-mc-vod.fancode.com"
 
-HEADERS = {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-}
+M3U_FILE = "fancode_live.m3u"
+JSON_FILE = "fancode_live.json"
 
-def clean_text(text):
-    if not text:
-        return ""
-    return str(text).replace("\n", " ").replace("\r", "").strip()
 
-def build_m3u():
-    response = requests.get(
-        API_URL,
-        headers=HEADERS,
-        impersonate="chrome124",
-        timeout=30
-    )
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8")
 
-    if response.status_code != 200:
-        print(f"Status Code: {response.status_code}")
-        print(f"Response Preview: {response.text[:300]}")
-        response.raise_for_status()
 
-    data = response.json()
+def main():
+    data = json.loads(fetch(JSON_URL))
+    matches = data.get("matches", [])
 
-    lines = ["#EXTM3U"]
-    count = 0
+    live = []
+    for m in matches:
+        if m.get("status") != "LIVE":
+            continue
 
-    def add_channel(ch, group_name="Live TV"):
-        nonlocal count
-        stream_url = clean_text(ch.get("stream_url"))
-        if not stream_url:
-            return
+        url = (m.get("streams") or {}).get("primary")
+        if not url:
+            continue
 
-        tv_id = clean_text(ch.get("live_tv_id"))
-        tv_name = clean_text(ch.get("tv_name") or "Unknown Channel")
-        logo = clean_text(ch.get("thumbnail_url") or ch.get("poster_url"))
-        group = clean_text(group_name)
+        url = url.replace(OLD_DOMAIN, NEW_DOMAIN)
+        title = (m.get("title") or "Unknown").replace("\r", " ").replace("\n", " ")
 
-        extinf = f'#EXTINF:-1 tvg-id="{tv_id}" tvg-logo="{logo}" group-title="{group}",{tv_name}'
-        lines.append(extinf)
-        lines.append(stream_url)
-        count += 1
+        live.append({
+            "match_id": str(m.get("match_id") or ""),
+            "title": title,
+            "category": m.get("category") or "Other",
+            "language": m.get("language") or "",
+            "status": m.get("status"),
+            "image": m.get("image") or "",
+            "stream_url": url,
+        })
 
-    if isinstance(data, list):
-        for item in data:
-            if isinstance(item, dict) and "channels" in item and isinstance(item["channels"], list):
-                cat_name = item.get("title") or item.get("category_name") or "Live TV"
-                for ch in item["channels"]:
-                    add_channel(ch, cat_name)
-            elif isinstance(item, dict) and "stream_url" in item:
-                add_channel(item, "Live TV")
-    elif isinstance(data, dict):
-        channels = data.get("channels") or data.get("data") or []
-        for ch in channels:
-            add_channel(ch, "Live TV")
+    now = datetime.datetime.now(ZoneInfo("Asia/Dhaka"))
+    generated_at = now.strftime("%d/%m/%Y, %I:%M:%S %p")
 
-    if count == 0:
-        raise ValueError("Kono channel pawa jayni! API response check koro.")
+    # JSON file
+    output_json = {
+        "source_updated_at": data.get("updatedAt"),
+        "generated_at": generated_at,
+        "total_live": len(live),
+        "matches": live,
+    }
+    with open(JSON_FILE, "w", encoding="utf-8") as f:
+        json.dump(output_json, f, ensure_ascii=False, indent=2)
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    # M3U file
+    lines = ["#EXTM3U", f"# Generated: {generated_at}"]
+    for m in live:
+        name = m["title"] + (f" [{m['language']}]" if m["language"] else "")
+        lines.append(
+            f'#EXTINF:-1 tvg-id="{m["match_id"]}" tvg-logo="{m["image"]}" '
+            f'group-title="{m["category"]}",{name}'
+        )
+        lines.append(m["stream_url"])
+
+    with open(M3U_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
-    print(f"Total {count} channels added to {OUTPUT_FILE}")
+    print(f"Done. Live matches: {len(live)}")
+
 
 if __name__ == "__main__":
-    build_m3u()
+    main()
