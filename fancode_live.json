@@ -1,34 +1,6 @@
 {
-  "source_updated_at": "30/11/2026, 1:54:25 am",
-  "generated_at": "30/11/2026, 03:37:16 AM",
-  "total_live": 3,
-  "matches": [
-    {
-      "match_id": "4247701",
-      "title": "[DRM] ENG | Real Sociedad Vs Sevilla Fc",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247701_53004_RS_SEV_FC-Web.png",
-      "stream_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247701_english_420420/ad-drm-h264/master.mpd"
-    },
-    {
-      "match_id": "4251120",
-      "title": "Almería Vs Sporting De Gijón",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://images.fancode.com/aig/match/v1795678540542/4251120_CASACARDS_SPORTY_APP.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251120_english_hls_f45e7626f870415_1ta-di_h264/1080p.m3u8"
-    },
-    {
-      "match_id": "4250617",
-      "title": "Det Vs Atl",
-      "category": "Golf",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/6_web.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4250617_english_hls_0ea283d2e316096_1ta-di_h264/1080p.m3u8"
-    }
-  ]
+  "source_updated_at": "30/11/2026, 4:15:47 am",
+  "generated_at": "30/11/2026, 09:12:51 AM",
+  "total_live": 0,
+  "matches": []
 }
