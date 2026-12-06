@@ -1,4 +1,6 @@
 #EXTM3U
-# Generated: 06/12/2026, 02:02:14 AM
-#EXTINF:-1 tvg-id="4251154" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" group-title="Golf",Day 3   World Feed [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4251154_english_hls_28ce28c84210668_1ta-di_h264/1080p.m3u8
+# Generated: 06/12/2026, 09:02:33 AM
+#EXTINF:-1 tvg-id="4249679" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Cricket",South Australia Vs Tasmania [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4249865" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249865_53101_WEL_ADL_fc-Web_1792223292290.jpg" group-title="Football",Wellington Phoenix Vs Adelaide United [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4249865_english_hls_f912f82e2528750_1ta-di_h264/1080p.m3u8
