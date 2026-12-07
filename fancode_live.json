@@ -1,16 +1,6 @@
 {
-  "source_updated_at": "7/12/2026, 3:02:54 am",
-  "generated_at": "07/12/2026, 03:39:45 AM",
-  "total_live": 1,
-  "matches": [
-    {
-      "match_id": "4247715",
-      "title": "[DRM] ENG | Atletico De Madrid Vs Real Betis",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247715_53004_ATM_RB_FC-App.png",
-      "stream_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247715_english_705765/ad-drm-h264/master.mpd"
-    }
-  ]
+  "source_updated_at": "7/12/2026, 8:27:06 am",
+  "generated_at": "07/12/2026, 09:05:46 AM",
+  "total_live": 0,
+  "matches": []
 }
