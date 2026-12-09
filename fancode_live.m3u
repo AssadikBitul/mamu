@@ -1,10 +1,14 @@
 #EXTM3U
-# Generated: 08/12/2026, 11:51:22 PM
-#EXTINF:-1 tvg-id="4251071" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-APP.jpg" group-title="Cricket",Dubai Capitals Vs Sharjah Warriorz [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4248766" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Gharafa-vs-Al-Nassr-Old-card.jpg" group-title="Football",Al Gharafa Vs Al Nassr Fc [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4248766_english_hls_7dfa16f76398317_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4249039" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249039_53057_HUS_ALS_fc-web_1789025065907.jpg" group-title="Football",Al Hussein Vs Al Seeb Club [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4249039_english_hls_73c1a2fec135511_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4249040" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249040_53057_SHR_EBFC_fc-web_1789025066153.jpg" group-title="Football",Al Shorta Vs East Bengal Fc [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4249040_english_hls_7ecf1aefdf84750_1ta-di_h264/1080p.m3u8
+# Generated: 09/12/2026, 09:25:45 AM
+#EXTINF:-1 tvg-id="4250959" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Cricket",Australia Vs New Zealand [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211631313_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251182" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251182_53172_CAN_ITA_FC-App.png" group-title="Cricket",Canada Vs Italy [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251182_english_hls_2a8c3f6cf363139_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251183" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251183_53172_JSY_UGA_FC-App.png" group-title="Cricket",Uganda Vs Jersey [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251183_english_hls_6b511d0f5274876_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251325" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251325_53177_THA_BRN_fc-app.jpg" group-title="Cricket",Thailand Vs Bahrain [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251325_english_hls_634819640b64819_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251333" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 1 [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251333_english_hls_42e982987413341_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251334" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 2 [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251334_english_hls_667dca9a6141141_2ta-di_h264/1080p.m3u8
