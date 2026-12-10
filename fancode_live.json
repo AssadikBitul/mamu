@@ -1,70 +1,43 @@
 {
-  "source_updated_at": "9/12/2026, 11:05:48 pm",
-  "generated_at": "09/12/2026, 11:43:15 PM",
-  "total_live": 7,
+  "source_updated_at": "10/12/2026, 12:50:27 pm",
+  "generated_at": "10/12/2026, 01:26:39 PM",
+  "total_live": 4,
   "matches": [
     {
-      "match_id": "4251072",
-      "title": "Sharjah Warriorz Vs Abu Dhabi Knight Riders",
+      "match_id": "4251184",
+      "title": "Nepal Vs United Arab Emirates",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251072_53162_SW_ADKR_FC-APP.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251184_53172_NEP_UAE_FC-App.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251184_english_hls_5d9881d35a50721_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4250925",
-      "title": "Oca Strikers Women Vs Wadi Kabir Royals Women",
+      "match_id": "4251185",
+      "title": "Namibia Vs Kuwait",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4250925_english_hls_decb727f0360597_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web12.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251185_english_hls_c93a1a96f614032_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4249033",
-      "title": "Al Khaldiya Sc Vs Kuwait Sc",
-      "category": "Football",
+      "match_id": "4251559",
+      "title": "Mumbai Xtreme Vs Up Challengers",
+      "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249033_53057_ALK_KSC_fc-web_1789025065877.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249033_english_hls_b7f5a8fd4b31788_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251559_english_hls_2ce3a0e7f997879_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4249034",
-      "title": "Al Wahda Vs Pfc Nasaf",
-      "category": "Football",
+      "match_id": "4251094",
+      "title": "Yalla Shabab Giants Vs Mustafa Fragrance House Strikers",
+      "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249034_53057_ALW_NAS_fc-web_1789025066228.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249034_english_hls_954095301d24415_1ta-di_h264/1080p.m3u8"
-    },
-    {
-      "match_id": "4249037",
-      "title": "Al Nahda Club Vs Al Faisaly",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249037_53057_ALN_ALF_fc-web_1789025065840.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249037_english_hls_d955a059cf23660_1ta-di_h264/1080p.m3u8"
-    },
-    {
-      "match_id": "4249038",
-      "title": "Al Rayyan Vs Al Taawoun Fc",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249038_53057_RAY_ALTW_fc-web_1789025066362.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249038_english_hls_48935e225581756_1ta-di_h264/1080p.m3u8"
-    },
-    {
-      "match_id": "4251156",
-      "title": "World Feed",
-      "category": "Tennis",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251094_53163_YSG_MFR_fc-App.jpg",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251094_english_hls_255e4f342d14053_1ta-di_h264/1080p.m3u8"
     }
   ]
 }
