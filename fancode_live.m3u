@@ -1,6 +1,20 @@
 #EXTM3U
-# Generated: 13/12/2026, 07:52:58 AM
-#EXTINF:-1 tvg-id="4251262" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png" group-title="Cricket",Pakistan Women Vs West Indies Women [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4251262_english_hls_65c9f9cf6118195_7ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251424" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251424_53183_ARG-W_CHN-W_FC-App.jpg" group-title="Hockey",Argentina Women Vs China Women [ENGLISH]
-https://bd-mc-vod.fancode.com/mumbai/4251424_english_hls_805dbcd1bb72691_2ta-di_h264/1080p.m3u8
+# Generated: 13/12/2026, 09:41:59 PM
+#EXTINF:-1 tvg-id="4250657" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="Cricket",South Africa Vs Bangladesh [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250657_english_hls_d1a5bacb8162085_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251077" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-APP.jpg" group-title="Cricket",Desert Vipers Vs Gulf Giants [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251077_english_hls_81bf4de81243290_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251574" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Cricket",Chennai Kings Vs Bihar Yoddhas [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251574_english_hls_2d6307950b30862_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251102" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251102_53163_MFR_MUT_fc-App.jpg" group-title="Cricket",Mustafa Fragrance House Strikers Vs Muscat Thunderers [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251102_english_hls_1c14a5e13477842_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4247722" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247722_53004_COR_ATH_FC-App.png" group-title="Football",[DRM] ENG | Deportivo De La Coruna Vs Athletic Club [ENGLISH]
+https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4250781" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250781_53038_BIR-W_LIV-W_fc-app.jpg" group-title="Football",Birmingham City F.c. Women Vs Liverpool Women [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250781_english_hls_960ba5963b80212_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250782" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250782_53038_WHU-W_AST-W_fc-app.jpg" group-title="Football",West Ham United Women Vs Aston Villa Women [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250782_english_hls_1378e7eeda99593_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251315" tvg-logo="https://images.fancode.com/aig/match/v1797164445597/4251315_CASACARDS_SPORTY_APP.png" group-title="Football",Granada Vs Girona Fc [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251315_english_hls_bf74907f9e96386_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250895" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="Golf",Day 3   Featured Groups [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250895_english_hls_c5c7f51e2925461_2ta-di_h264/1080p.m3u8
