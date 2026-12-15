@@ -1,43 +1,43 @@
 {
-  "source_updated_at": "14/12/2026, 11:21:52 am",
-  "generated_at": "14/12/2026, 12:11:12 PM",
+  "source_updated_at": "15/12/2026, 10:08:37 am",
+  "generated_at": "15/12/2026, 10:40:32 AM",
   "total_live": 4,
   "matches": [
     {
-      "match_id": "4249534",
-      "title": "South Australian Scorpions Vs Western Australia Women",
+      "match_id": "4249535",
+      "title": "Act Meteors Vs New South Wales Breakers",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4251190",
-      "title": "Jersey Vs Namibia",
+      "match_id": "4251192",
+      "title": "Uganda Vs Italy",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251190_53172_JSY_NAM_FC-App.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251192_53172_UGA_ITA_FC-App.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251192_english_hls_650a9bb2eb27810_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4251191",
-      "title": "Canada Vs Nepal",
+      "match_id": "4251193",
+      "title": "United Arab Emirates Vs Kuwait",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251191_53172_NEP_CAN_FC-App.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251191_english_hls_089ea29b2234382_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251193_53172_UAE_KUW_FC-App.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251193_english_hls_7ef16cde5384949_1ta-di_h264/1080p.m3u8"
     },
     {
-      "match_id": "4251575",
-      "title": "Bengaluru Thunders Vs Mumbai Xtreme",
+      "match_id": "4251665",
+      "title": "Bhutan Vs Maldives",
       "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251665_53193_BHU_MDV_fc-app.png",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251665_english_hls_841ab72b236883_1ta-di_h264/1080p.m3u8"
     }
   ]
 }
