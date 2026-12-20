@@ -1,2 +1,20 @@
 #EXTM3U
-# Generated: 20/12/2026, 01:44:01 PM
+# Generated: 20/12/2026, 08:09:38 PM
+#EXTINF:-1 tvg-id="4251128" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="Cricket",England Vs South Africa [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251113" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251113_53163_YSG_ROS_fc-App.jpg" group-title="Cricket",Royal Oman Stallions Vs Majees Titans [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251656" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251656_53191_JWK_HKP_FC-App.png" group-title="Cricket",Jwala Kings Vs Har Ki Pauri Knight [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251656_english_hls_1d5d62472114700_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251082" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg" group-title="Cricket",Abu Dhabi Knight Riders Vs Gulf Giants [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4247731" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247731_53004_RVL_MAG_FC-App.png" group-title="Football",Rayo Vallecano Vs Malaga [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4247731_english_hls_5300231cee68704_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250785" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250785_53038_MCI-W_EVE-W_fc-app.jpg" group-title="Football",Manchester City Women Vs Everton Women [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250785_english_hls_8c950f28aa22385_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250786" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250786_53038_CHL-W_ARS-W_fc-app.jpg" group-title="Football",Charlton Athletic F.c Women Vs Arsenal Women [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4250786_english_hls_383bb03c1682187_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251621" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png" group-title="Football",Albacete Vs Rcd Mallorca [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251434" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251434_53183_GER-W_BEL-W_FC-App.jpg" group-title="Hockey",Germany Women Vs Belgium Women [ENGLISH]
+https://bd-mc-vod.fancode.com/mumbai/4251434_english_hls_854c36717a65711_2ta-di_h264/1080p.m3u8
