@@ -1,25 +1,6 @@
 {
-  "source_updated_at": "20/12/2026, 2:27:39 am",
-  "generated_at": "20/12/2026, 02:59:03 AM",
-  "total_live": 2,
-  "matches": [
-    {
-      "match_id": "4247730",
-      "title": "Fc Barcelona Vs Real Sociedad",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-App.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4247730_english_hls_8b60cc3a4686608_1ta-di_h264/1080p.m3u8"
-    },
-    {
-      "match_id": "4251622",
-      "title": "Almería Vs Real Valladolid",
-      "category": "Football",
-      "language": "ENGLISH",
-      "status": "LIVE",
-      "image": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_SPORTY_APP.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251622_english_hls_6f31a05afb8996_7ta-di_h264/1080p.m3u8"
-    }
-  ]
+  "source_updated_at": "20/12/2026, 5:57:53 am",
+  "generated_at": "20/12/2026, 06:34:31 AM",
+  "total_live": 0,
+  "matches": []
 }
