@@ -1,16 +1,16 @@
 {
-  "source_updated_at": "23/12/2026, 6:26:31 am",
-  "generated_at": "23/12/2026, 07:59:27 AM",
+  "source_updated_at": "23/12/2026, 1:48:59 pm",
+  "generated_at": "23/12/2026, 02:40:15 PM",
   "total_live": 1,
   "matches": [
     {
-      "match_id": "4250624",
-      "title": "Det Vs Ny",
-      "category": "Golf",
+      "match_id": "4251276",
+      "title": "Sydney Thunder Vs Adelaide Strikers",
+      "category": "Cricket",
       "language": "ENGLISH",
       "status": "LIVE",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4250624_english_hls_f10b9aaed776809_1ta-di_h264/1080p.m3u8"
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-app_1797426127097.jpg",
+      "stream_url": "https://bd-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/1080p.m3u8"
     }
   ]
 }
